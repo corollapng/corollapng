@@ -5,7 +5,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Idiomas-PT%20%C2%B7%20EN%20%C2%B7%20FR-16161A?style=for-the-badge&labelColor=09090B" alt="Idiomas: Português, English, Français" />
   <img src="https://img.shields.io/badge/Foco-Sistemas%20%26%20Seguran%C3%A7a-16161A?style=for-the-badge&labelColor=09090B" alt="Foco" />
-  <img src="https://img.shields.io/badge/OS-Windows-16161A?style=for-the-badge&logo=windows&logoColor=F4F4F5&labelColor=09090B" alt="Windows" />
+  <img src="https://img.shields.io/badge/OS-Arch%20Linux%20%C2%B7%20Windows-16161A?style=for-the-badge&logo=archlinux&logoColor=1793D1&labelColor=09090B" alt="Arch Linux e Windows" />
 </p>
 
 ---
@@ -43,6 +43,7 @@ Sou **Doisce** (`@corollapng`), desenvolvedor focado em **engenharia de sistemas
   <img src="https://img.shields.io/badge/Docker-16161A?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
   <img src="https://img.shields.io/badge/AWS-16161A?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" alt="AWS" />
   <img src="https://img.shields.io/badge/Git-16161A?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/Arch_Linux-16161A?style=for-the-badge&logo=archlinux&logoColor=1793D1" alt="Arch Linux" />
   <img src="https://img.shields.io/badge/Windows-16161A?style=for-the-badge&logo=windows&logoColor=0078D6" alt="Windows" />
 </p>
 
