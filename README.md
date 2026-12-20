@@ -3,8 +3,9 @@
 </div>
 
 <p align="center">
+  <a href="https://abyssexternal.com/"><img src="https://img.shields.io/badge/Abyss_External-abyssexternal.com-16161A?style=for-the-badge&labelColor=09090B" alt="Abyss External" /></a>
+  <a href="https://discord.gg/sZ3kjfkHvR"><img src="https://img.shields.io/badge/Discord-Comunidade_Oficial-16161A?style=for-the-badge&logo=discord&logoColor=5865F2&labelColor=09090B" alt="Discord Oficial Abyss External" /></a>
   <img src="https://img.shields.io/badge/Idiomas-PT%20%C2%B7%20EN%20%C2%B7%20FR-16161A?style=for-the-badge&labelColor=09090B" alt="Idiomas: Português, English, Français" />
-  <img src="https://img.shields.io/badge/Foco-Sistemas%20%26%20Seguran%C3%A7a-16161A?style=for-the-badge&labelColor=09090B" alt="Foco" />
   <img src="https://img.shields.io/badge/OS-Arch%20Linux%20%C2%B7%20Windows-16161A?style=for-the-badge&logo=archlinux&logoColor=1793D1&labelColor=09090B" alt="Arch Linux e Windows" />
 </p>
 
@@ -12,8 +13,9 @@
 
 ### Sobre
 
-Sou **Doisce** (`@corollapng`), desenvolvedor focado em **engenharia de sistemas**, **engenharia reversa**, **engenharia com IA / prompt injection**, **criação de cheats externos** e **arquitetura full-stack em produção**.
+Sou **Doisce** (`@corollapng`), criador da **[Abyss External](https://abyssexternal.com/)** e desenvolvedor focado em **engenharia de sistemas**, **engenharia reversa**, **engenharia com IA / prompt injection**, **criação de cheats externos** e **arquitetura full-stack em produção**.
 
+- **Projeto Oficial**: **[Abyss External](https://abyssexternal.com/)** — plataforma brasileira de softwares externos indetectáveis para Windows 10/11 ([Catálogo](https://abyssexternal.com/catalogo) · [Valorant](https://abyssexternal.com/software/valorant-r124) · [HWID Spoofer](https://abyssexternal.com/software/spoofer-robot-r110) · [Status](https://abyssexternal.com/status) · [Discord](https://discord.gg/sZ3kjfkHvR)).
 - **Engenharia Reversa & Game Tooling**: análise de binários Windows, estruturas de memória, protocolos e ferramentas externas em `C++` e `C#`.
 - **Engenharia com IA & Segurança**: construção de fluxos agênticos, automações avançadas e pesquisa prática em **prompt injection** e segurança de LLMs.
 - **Full-Stack & Infraestrutura**: aplicações web completas em `TypeScript`, `React`, `Next.js`, `Node.js`, `PostgreSQL`, `Redis`, `Docker` e `AWS`.
